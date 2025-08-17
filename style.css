@@ -1,0 +1,356 @@
+/* CSS Reset*/
+
+*{
+margin:0;
+padding: 0;
+}
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+background-color: white;
+font-size: 1rem;
+line-height: 1.5;
+margin: 1rem;
+padding: 1rem;
+
+}
+
+.logomarca{
+    width: 10%;
+
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 1.25rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 0.25rem;
+    gap:1rem;
+}
+
+header nav ul{
+    display: flex;
+    background-color: rgb(241, 177, 124);
+    list-style: none;
+    gap: 2rem;
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 0.25rem;
+}
+
+header nav ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover{
+    color: black;
+}
+
+.mobile-message{
+    display: none;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: 1.25rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 0.25rem;
+    gap: 1rem;
+}
+
+div.home{
+    margin: 2rem;
+    padding: 1rem;
+    text-align: center;
+    background-color: rgb(241, 177, 124);
+    border-radius: 0.25rem;
+    font-weight: bold;
+    color: white;
+}
+
+div.home h2{
+    color: rgb(34, 34, 34);
+}
+
+div.diferenciais h2{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    color: rgb(34, 34, 34);
+    padding: 1rem
+}
+
+div.diferenciais h3{
+    display: flex;
+    justify-self: center;
+    text-align: center;
+    margin-bottom: 1rem;
+    color:rgb(34, 34, 34);
+}
+
+div.diferenciais{
+    display: flex;
+    color: white;
+    margin: 2rem;;
+    display: grid;
+    grid-template-columns: repeat(autofit,minmax(15rem,1fr) );
+    gap: 2rem;
+    text-align: justify;
+}
+
+div.item{
+    padding: 1rem;
+    background-color: rgb(241, 177, 124);
+    border-radius: 0.25rem;
+}
+
+.sobre{
+    margin: 2rem;
+    margin-top: 0;;
+    padding: 1rem;
+    text-align: justify;
+    background-color: rgb(241, 177, 124);
+    border-radius: 0.25rem;
+    color: rgb(34, 34, 34);
+}
+
+.sobre p{
+    color: white;
+    margin-top: 1rem;
+}
+
+div.serviços{
+    color: rgb(34, 34, 34);
+    margin: 2rem;;
+    margin-top: 0;
+    display: grid;
+    grid-template-columns: repeat(3,8fr);
+    gap: 2rem;
+    text-align: center;
+}
+
+div.serviços h2{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border-radius: 0.25rem;
+    border-color: rgb(36, 36, 36);
+    border-style: solid;
+    border-width: 0.1rem;
+    padding: 0.5rem;
+}
+
+.elemento{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    background-color: rgb(241, 177, 124);
+    border-radius: 0.25rem;
+
+}
+
+div.diferenciais h2{
+    border-radius: 0.25rem;
+    border-width: 0.1rem;
+    border-color: rgb(36, 36, 36);
+    border-style: solid;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    color: rgb(34, 34, 34);
+}
+
+div.depoimentos{
+    margin: 2rem;
+    margin-top: 0;;
+    padding: 1rem;
+    text-align: justify;
+    background-color: rgb(241, 177, 124);
+    border-radius: 0.25rem;
+    color: rgb(255, 255, 255);
+}
+
+div.depoimentos h2{
+    margin-bottom: 1rem;
+    color: rgb(34,34,34) ;
+}
+
+div.depoimentos h3{
+    margin-bottom: 0.5rem;
+    color: rgb(95, 95, 95);
+}
+
+div.contato ul{
+    display: grid;
+    justify-content: space-between;
+    grid-template-columns: repeat(3, 3fr);
+    gap:1rem;
+    list-style: none;
+    gap: 0.5rem;
+    margin: 0 2rem 0 2rem;
+}
+
+.objeto{
+    padding: 1rem;
+    background-color: rgb(241, 177, 124);
+    border-radius: 0.25rem;
+    font-weight: bold;
+    color: rgb(36, 36, 36);
+    text-align: center;
+}
+
+div.contato h2{
+    margin: 2rem;
+    margin-top: 0;
+    color: rgb(34,34,34);
+    border-radius: 0.25rem;
+    border-color: rgb(36, 36, 36);
+    border-style: solid;
+    border-width: 0.1rem;
+    padding: 0.5rem;
+}
+
+div.formulario{
+    padding: 1rem;
+    margin: 2rem;
+    background-color: rgb(241, 177, 124);
+    border-radius: 0.25rem;
+    color: white;
+}
+
+div.formulario input{
+    display:inline-block;
+    justify-content: space-between;
+    grid-template-columns: repeat(2,2fr);
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    margin: 1rem 0 1rem 0;
+    gap: 1rem;
+    border-width: 0.1rem;
+    width: 100%;
+    max-width: 31%;
+
+}
+
+div.formulario textarea{
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    margin: 1rem 0 1rem 0;
+    width: 98%;
+
+}
+
+button{
+    display: block;
+    justify-content: center;
+    border-radius: 0.25rem;
+    width: 10%;
+    border-width: 0.1rem;
+    background-color: rgb(66, 66, 66);
+    color: white;
+    padding: 0.25rem;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+button:hover{
+    color: black;
+    background-color: white;
+    transition: 0.3s;
+    font-weight: bold;
+
+}
+
+footer{
+    text-align: center;
+    border-radius: 0.25rem;
+    border-color: rgb(36, 36, 36);
+    border-style: solid;
+    margin: 0 2rem 0 2rem;
+    padding: 1rem;
+    border-width: 0.1rem;
+}
+
+@media (max-width: 600px){
+
+    body{
+        margin:0;
+        padding:0;
+    }
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    div.mobile-message{
+    display: flex;
+    color: rgb(252, 74, 61);
+    font-style: italic;
+    }
+    
+    header nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    }
+
+    main{
+    margin-top: 0;
+    padding-top: 0;
+    }
+
+    div.serviços {
+    grid-template-columns: 1fr;
+    }
+
+    div.formulario input{
+    max-width: 25%;
+    }
+
+    div.formulario textarea{
+    max-width: 80%;
+    }
+
+    div.contato ul {
+    grid-template-columns: 1fr;
+    }
+
+    button{
+    width: 20%;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px){
+
+    body{
+    margin:0;
+    padding:0;
+    }
+
+    header{
+    flex-direction: column;
+    text-align: center;
+    }
+
+    div.contato ul {
+    grid-template-columns: 1fr;
+    }
+
+    div.mobile-message{
+    display: flex;
+    color: rgb(252, 74, 61);
+    font-style: italic;
+    }
+}
